@@ -1,6 +1,6 @@
 """Placeholder cache settings."""
 
-POOL_SIZE = 50
+POOL_SIZE = 20
 NODES = 3
 
 

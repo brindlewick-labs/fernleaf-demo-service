@@ -1,7 +1,7 @@
 """Placeholder queue helpers."""
 
 KNOWN_SCHEMAS = (1, 2)
-CLUSTER = "old"
+CLUSTER = "new"
 
 
 def accept(message):
